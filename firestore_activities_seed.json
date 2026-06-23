@@ -1,0 +1,581 @@
+[
+  {
+    "name": "Estuary Fishing Tour",
+    "description": "Experience traditional estuary fishing with expert local guides. Perfect for both beginners and experienced anglers looking to catch local species in the calm waters near Uppuveli Beach. Advanced booking required for best experience.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/estuary-fishing.jpg",
+    "price": 16500,
+    "priceUnit": "per person",
+    "duration": "4 hours",
+    "category": "Water Sports",
+    "categoryColor": "#06B6D4",
+    "location": "Uppuveli Estuary",
+    "difficulty": "Easy",
+    "rating": 4.6,
+    "reviews": 45,
+    "isActive": true,
+    "included": [
+      "Professional fishing guide",
+      "All fishing equipment",
+      "Bait and tackle",
+      "Drinking water",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Sun hat",
+      "Sunscreen SPF 50+",
+      "Sunglasses",
+      "Camera",
+      "Light jacket"
+    ],
+    "availableTimes": [
+      "6:00 AM",
+      "2:00 PM"
+    ],
+    "minGuests": 1,
+    "maxGuests": 6,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "1 day minimum"
+  },
+  {
+    "name": "Sri Lankan Table - Private Dining",
+    "description": "Uppuveli Beach by DSK's take on the Sri Lankan favorite - rice and curry, Trincomalee style. Enjoy an authentic culinary journey with traditional dishes prepared by our executive chef, served in an intimate private dining setting.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/sri-lankan-table.jpg",
+    "price": 9350,
+    "priceUnit": "per person",
+    "duration": "2 hours",
+    "category": "Signature Dining",
+    "categoryColor": "#F59E0B",
+    "location": "Main Restaurant - Private Area",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "reviews": 187,
+    "isActive": true,
+    "included": [
+      "Full rice and curry spread",
+      "Traditional Sri Lankan appetizers",
+      "Fresh coconut sambol",
+      "Multiple curry varieties",
+      "Traditional dessert",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Appetite for authentic flavors",
+      "Camera for food photos"
+    ],
+    "availableTimes": [
+      "7:00 PM",
+      "7:30 PM",
+      "8:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 8,
+    "bookingExtension": "232",
+    "advanceNotice": "Book by 10:00 AM same day"
+  },
+  {
+    "name": "Crab Cove - Beachfront Crab Dining",
+    "description": "Your choice of fresh crab served at a secluded beachfront 'in sand' location. This signature dining experience combines premium seafood with the romantic ambiance of dining on the beach under the stars.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/crab-cove.jpg",
+    "price": 13750,
+    "priceUnit": "per person",
+    "duration": "2.5 hours",
+    "category": "Signature Dining",
+    "categoryColor": "#F59E0B",
+    "location": "Private Beach Area",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "reviews": 142,
+    "isActive": true,
+    "included": [
+      "Fresh crab preparation (choice of style)",
+      "Beach table setup with lanterns",
+      "Side dishes and condiments",
+      "Welcome beverage",
+      "Private server",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Camera",
+      "Light shawl or jacket for evening breeze",
+      "Comfortable beachwear"
+    ],
+    "availableTimes": [
+      "7:00 PM",
+      "7:30 PM",
+      "8:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 6,
+    "bookingExtension": "232",
+    "advanceNotice": "Book by 10:00 AM same day"
+  },
+  {
+    "name": "Chef's Table - Custom Menu Experience",
+    "description": "Personalized dining with a menu created exclusively for you by our executive chef. This ultimate culinary experience allows you to customize every aspect of your meal. Custom menus also available for dietary preferences.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/chefs-table.jpg",
+    "price": 19800,
+    "priceUnit": "per person",
+    "duration": "3 hours",
+    "category": "Signature Dining",
+    "categoryColor": "#F59E0B",
+    "location": "Chef's Private Dining Area",
+    "difficulty": "Easy",
+    "rating": 5.0,
+    "reviews": 89,
+    "isActive": true,
+    "included": [
+      "Custom multi-course menu",
+      "Chef consultation and interaction",
+      "Premium ingredients",
+      "Wine pairing recommendations",
+      "Personalized menu card",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Smart resort wear (dress code)",
+      "Camera",
+      "Dietary preferences (advance notice)"
+    ],
+    "availableTimes": [
+      "7:00 PM",
+      "7:30 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 6,
+    "bookingExtension": "232",
+    "advanceNotice": "Book by 10:00 AM same day"
+  },
+  {
+    "name": "Anniversary Celebration Package",
+    "description": "Celebrate your special milestone with our comprehensive anniversary package. The restaurant team will arrange beautiful decorations, a special menu, and all the touches needed to make your anniversary unforgettable.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/anniversary.jpg",
+    "price": 16500,
+    "priceUnit": "per couple",
+    "duration": "3 hours",
+    "category": "Special Occasions",
+    "categoryColor": "#EC4899",
+    "location": "Restaurant or Beachfront",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "reviews": 156,
+    "isActive": true,
+    "included": [
+      "Romantic table decorations",
+      "Anniversary cake",
+      "Sparkling beverage",
+      "Special 3-course menu",
+      "Photographer for key moments",
+      "Room decoration",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Camera",
+      "Festive attire",
+      "Your partner!"
+    ],
+    "availableTimes": [
+      "7:00 PM",
+      "7:30 PM",
+      "8:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 2,
+    "bookingExtension": "232",
+    "advanceNotice": "Book by 10:00 AM same day"
+  },
+  {
+    "name": "Birthday Celebration Package",
+    "description": "Make birthdays extra special with our dedicated celebration package. Our team handles all arrangements including decorations, birthday cake, and special menu options tailored to the birthday person's preferences.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/birthday.jpg",
+    "price": 13200,
+    "priceUnit": "per celebration",
+    "duration": "2.5 hours",
+    "category": "Special Occasions",
+    "categoryColor": "#EC4899",
+    "location": "Restaurant or Poolside",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "reviews": 203,
+    "isActive": true,
+    "included": [
+      "Birthday decorations",
+      "Custom birthday cake",
+      "Special menu options",
+      "Birthday song performance",
+      "Photo opportunities",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Camera",
+      "Party attire",
+      "Guest list (if applicable)"
+    ],
+    "availableTimes": [
+      "12:00 PM",
+      "6:00 PM",
+      "7:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 12,
+    "bookingExtension": "232",
+    "advanceNotice": "Book by 10:00 AM same day"
+  },
+  {
+    "name": "Places of Worship Tour",
+    "description": "Explore the rich spiritual heritage of Trincomalee with visits to Buddhist temples, Hindu temples, Catholic Churches, and Mosques, all within 2km from the resort. Learn about the cultural diversity and religious harmony of the region.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/worship-tour.jpg",
+    "price": 8800,
+    "priceUnit": "per person",
+    "duration": "3.5 hours",
+    "category": "Cultural Tour",
+    "categoryColor": "#8B5CF6",
+    "location": "Trincomalee Area (2km radius)",
+    "difficulty": "Easy",
+    "rating": 4.7,
+    "reviews": 98,
+    "isActive": true,
+    "included": [
+      "Private vehicle transport",
+      "English-speaking guide",
+      "Entrance fees",
+      "Bottled water",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Modest clothing (shoulders and knees covered)",
+      "Camera",
+      "Sunscreen",
+      "Hat",
+      "Comfortable walking shoes"
+    ],
+    "availableTimes": [
+      "8:00 AM",
+      "2:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 8,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "1 day minimum"
+  },
+  {
+    "name": "Trincomalee City Heritage Tour",
+    "description": "Discover Trincomalee's rich history and culture including the historic Fort Frederick built by the Portuguese in the 17th century, and the sacred Koneswaram Temple offering breathtaking views of the Indian Ocean. A journey through time and culture.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/city-tour.jpg",
+    "price": 13200,
+    "priceUnit": "per person",
+    "duration": "5 hours",
+    "category": "Cultural Tour",
+    "categoryColor": "#8B5CF6",
+    "location": "Trincomalee City",
+    "difficulty": "Moderate",
+    "rating": 4.8,
+    "reviews": 167,
+    "isActive": true,
+    "included": [
+      "Private air-conditioned vehicle",
+      "Professional tour guide",
+      "All entrance fees",
+      "Bottled water and snacks",
+      "Fort Frederick visit",
+      "Koneswaram Temple visit",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Comfortable walking shoes",
+      "Sun protection (hat, sunscreen)",
+      "Camera",
+      "Light jacket",
+      "Modest clothing for temple"
+    ],
+    "availableTimes": [
+      "8:00 AM",
+      "9:00 AM",
+      "2:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 10,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "1 day minimum"
+  },
+  {
+    "name": "Pigeon Island Snorkeling Adventure",
+    "description": "Experience world-class snorkeling at Pigeon Island National Park, featuring vibrant coral reefs and diverse marine life including sea turtles, reef sharks, and hundreds of tropical fish species. One of Sri Lanka's premier snorkeling destinations.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/pigeon-island.jpg",
+    "price": 19800,
+    "priceUnit": "per person",
+    "duration": "4 hours",
+    "category": "Adventure",
+    "categoryColor": "#3B82F6",
+    "location": "Pigeon Island National Park",
+    "difficulty": "Moderate",
+    "rating": 4.9,
+    "reviews": 312,
+    "isActive": true,
+    "included": [
+      "Boat transport to island",
+      "Snorkeling equipment (mask, fins, snorkel)",
+      "Life jackets",
+      "Professional guide",
+      "National park entrance fees",
+      "Underwater photography tips",
+      "Drinking water and snacks",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Swimwear",
+      "Towel",
+      "Waterproof camera or phone case",
+      "Sunscreen (reef-safe)",
+      "Change of clothes",
+      "Underwater shoes (optional)"
+    ],
+    "availableTimes": [
+      "7:00 AM",
+      "8:00 AM",
+      "2:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 12,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "1 day minimum"
+  },
+  {
+    "name": "Nilaveli Beach Day Trip",
+    "description": "Visit the stunning Nilaveli Beach, consistently ranked among Sri Lanka's most beautiful beaches. Enjoy pristine white sand, crystal-clear waters, and serene beauty perfect for swimming, relaxing, and photography.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/nilaveli-beach.jpg",
+    "price": 7150,
+    "priceUnit": "per person",
+    "duration": "4 hours",
+    "category": "Beach Experience",
+    "categoryColor": "#10B981",
+    "location": "Nilaveli Beach",
+    "difficulty": "Easy",
+    "rating": 4.7,
+    "reviews": 134,
+    "isActive": true,
+    "included": [
+      "Round trip transport",
+      "Beach access",
+      "Bottled water",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Swimwear",
+      "Beach towel",
+      "Sunscreen",
+      "Sunglasses",
+      "Hat",
+      "Camera",
+      "Cash for food/drinks at beach"
+    ],
+    "availableTimes": [
+      "9:00 AM",
+      "10:00 AM",
+      "2:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 15,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "1 day minimum"
+  },
+  {
+    "name": "Beachfront Picnic Experience",
+    "description": "Enjoy a private picnic arrangement on the pristine Uppuveli Beach with custom menu and professional setup. Perfect for romantic occasions, family gatherings, or simply a unique dining experience by the ocean.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/beach-picnic.jpg",
+    "price": 10450,
+    "priceUnit": "per setup",
+    "duration": "2.5 hours",
+    "category": "Dining Experience",
+    "categoryColor": "#F59E0B",
+    "location": "Uppuveli Beach - Private Area",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "reviews": 76,
+    "isActive": true,
+    "included": [
+      "Beach picnic setup with mat/blankets",
+      "Customized food basket",
+      "Beverages (soft drinks, juice)",
+      "Fresh fruit platter",
+      "Decorative elements",
+      "Full cleanup service",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Camera",
+      "Sunscreen",
+      "Sunglasses",
+      "Light beach attire"
+    ],
+    "availableTimes": [
+      "11:00 AM",
+      "12:00 PM",
+      "4:00 PM",
+      "5:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 8,
+    "bookingExtension": "232 or 180",
+    "advanceNotice": "Book by 10:00 AM same day"
+  },
+  {
+    "name": "Sunrise Beach Yoga Session",
+    "description": "Start your day with a rejuvenating yoga session on the beach as the sun rises over the Indian Ocean. Led by a certified instructor, this peaceful practice combines breathwork, stretching, and meditation in a stunning natural setting.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/beach-yoga.jpg",
+    "price": 6050,
+    "priceUnit": "per person",
+    "duration": "1 hour",
+    "category": "Wellness",
+    "categoryColor": "#84CC16",
+    "location": "Uppuveli Beach",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "reviews": 218,
+    "isActive": true,
+    "included": [
+      "Certified yoga instructor",
+      "Yoga mats",
+      "Beach setup",
+      "Fresh coconut water after session",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Comfortable yoga/workout clothes",
+      "Towel",
+      "Water bottle",
+      "Sunscreen",
+      "Hair tie (if needed)"
+    ],
+    "availableTimes": [
+      "6:00 AM",
+      "6:15 AM"
+    ],
+    "minGuests": 1,
+    "maxGuests": 12,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "1 day minimum"
+  },
+  {
+    "name": "Traditional Sri Lankan Spa Package",
+    "description": "Indulge in a 90-minute traditional Sri Lankan massage and spa treatment. Experience ancient Ayurvedic healing techniques using herbal oils and aromatherapy, designed to relax, rejuvenate, and restore balance to body and mind.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/spa-massage.jpg",
+    "price": 9350,
+    "priceUnit": "per person",
+    "duration": "90 minutes",
+    "category": "Wellness",
+    "categoryColor": "#84CC16",
+    "location": "Resort Spa",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "reviews": 267,
+    "isActive": true,
+    "included": [
+      "90-minute full body massage",
+      "Herbal oil treatment",
+      "Aromatherapy session",
+      "Steam therapy",
+      "Herbal tea",
+      "Relaxation area access",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Comfortable clothing for after treatment",
+      "Arrive 10 minutes early"
+    ],
+    "availableTimes": [
+      "9:00 AM",
+      "11:00 AM",
+      "2:00 PM",
+      "4:00 PM",
+      "6:00 PM"
+    ],
+    "minGuests": 1,
+    "maxGuests": 4,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "Same day booking available"
+  },
+  {
+    "name": "Coastal Kayaking Adventure",
+    "description": "Explore the beautiful Uppuveli coastline from a unique perspective. Paddle along calm waters, discover hidden coves, and enjoy the tropical scenery. Perfect for beginners with basic instruction provided.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/kayaking.jpg",
+    "price": 6600,
+    "priceUnit": "per person",
+    "duration": "2 hours",
+    "category": "Water Sports",
+    "categoryColor": "#06B6D4",
+    "location": "Uppuveli Coastline",
+    "difficulty": "Easy",
+    "rating": 4.6,
+    "reviews": 91,
+    "isActive": true,
+    "included": [
+      "Kayak rental",
+      "Paddle and safety gear",
+      "Life jacket",
+      "Basic instruction and safety briefing",
+      "Waterproof bag for belongings",
+      "Drinking water",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Swimwear",
+      "Towel",
+      "Sunscreen",
+      "Sunglasses with strap",
+      "Waterproof phone case",
+      "Change of clothes"
+    ],
+    "availableTimes": [
+      "7:00 AM",
+      "8:00 AM",
+      "4:00 PM",
+      "5:00 PM"
+    ],
+    "minGuests": 1,
+    "maxGuests": 8,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "1 day minimum"
+  },
+  {
+    "name": "Sunset Dolphin & Whale Watching",
+    "description": "Embark on an unforgettable boat tour to spot dolphins and the majestic blue whales in Trincomalee waters. Best season from March to August. Witness these incredible creatures in their natural habitat with expert marine guides.",
+    "imageUrl": "https://firebasestorage.googleapis.com/path-to-upload/dolphin-watching.jpg",
+    "price": 15400,
+    "priceUnit": "per person",
+    "duration": "3 hours",
+    "category": "Adventure",
+    "categoryColor": "#3B82F6",
+    "location": "Trincomalee Waters",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "reviews": 289,
+    "isActive": true,
+    "included": [
+      "Private boat charter",
+      "Experienced marine guide",
+      "Life jackets and safety equipment",
+      "Binoculars",
+      "Light refreshments and water",
+      "Photography assistance",
+      "10% service charge"
+    ],
+    "toBring": [
+      "Camera with zoom lens",
+      "Sunscreen",
+      "Hat",
+      "Sunglasses",
+      "Light jacket for ocean breeze",
+      "Motion sickness medication (if needed)"
+    ],
+    "availableTimes": [
+      "6:00 AM",
+      "3:00 PM",
+      "4:00 PM"
+    ],
+    "minGuests": 2,
+    "maxGuests": 15,
+    "bookingExtension": "0 or 100",
+    "advanceNotice": "1 day minimum",
+    "seasonalNote": "Best viewing March to August"
+  }
+]
